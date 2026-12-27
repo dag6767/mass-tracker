@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="#171526">
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="MASS TRACKER  •  СЕГОДНЯ" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="15sp"/>
+    <TextView android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="0 из 5 выполнено" android:textColor="#B9A7FF" android:paddingTop="5dp" android:paddingBottom="8dp" android:textSize="12sp"/>
+    <TextView android:id="@+id/task0" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="5dp" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <TextView android:id="@+id/task1" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="5dp" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <TextView android:id="@+id/task2" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="5dp" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <TextView android:id="@+id/task3" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="5dp" android:textColor="#FFFFFF" android:textSize="13sp"/>
+    <TextView android:id="@+id/task4" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="5dp" android:textColor="#FFFFFF" android:textSize="13sp"/>
+</LinearLayout>
